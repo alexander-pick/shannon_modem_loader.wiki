@@ -1,3 +1,5 @@
+## Howto Extract Fastboot Package Radio Images
+
 1. Download image from https://developers.google.com/android/images
 
 2. Extract zip
@@ -47,3 +49,8 @@ $ xxd modem.bin | head
 ```
 
 8. Load this modem.bin into IDA and have fun
+
+## Additional Links
+
+https://developers.google.com/android/binary_transparency/pixel_verification
+https://review.calyxos.org/c/CalyxOS/scripts/+/31154

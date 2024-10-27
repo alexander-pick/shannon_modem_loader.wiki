@@ -52,5 +52,5 @@ $ xxd modem.bin | head
 
 ## Additional Links
 
-https://developers.google.com/android/binary_transparency/pixel_verification
-https://review.calyxos.org/c/CalyxOS/scripts/+/31154
+* https://developers.google.com/android/binary_transparency/pixel_verification
+* https://review.calyxos.org/c/CalyxOS/scripts/+/31154

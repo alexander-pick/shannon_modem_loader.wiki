@@ -1,4 +1,12 @@
-Occasionally you will encounter modem.bin images with the following structure:
+# Non-Exynos Samsung Images
+
+## Warning
+
+This image is not a Shannon firmware image and cannot be loaded with this loader software. Please be aware that Samsung releases Exynos and Qualcomm based devices at the same time, with the same model name but different device identifiers. Please make sure you downloaded Exynos based firmware for processing it with this module.
+
+## How to validate if a modem.bin is a Non-Exynos one
+
+Occasionally you will encounter modem.bin images with the following structure. They cannot be loaded with this loader and will show up as simple binary if dragged into IDA.
 
 ```
 xxd modem.bin | head
@@ -49,5 +57,3 @@ ipa_fws.b00           ipa_fws.b03  lanai        modem.b02  modem.b05  modem.b08 
 ipa_fws.b01           ipa_fws.b04  modem.b00    modem.b03  modem.b06  modem.b09  modem.b12  modem.b15  modem.b18  modem.b22  modem.b25  modem.b29  modem.b32  modem.b35  modem_dtb.b00  modem_dtb.mdt  modemr.jsn
 
 ```
-
-This image is not a Shannon firmware image and cannot be loaded with this loader software. Please be aware that Samsung releases Exynos and Qualcomm based devices at the same time, with the same model name but different device identifiers. Please make sure you downloaded Exynos based firmware for processing it with this module.

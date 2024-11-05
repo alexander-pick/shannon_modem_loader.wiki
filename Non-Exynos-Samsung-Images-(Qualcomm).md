@@ -2,7 +2,7 @@
 
 ## Warning
 
-This image is not a Shannon firmware image and cannot be loaded with this loader software. Please be aware that Samsung releases Exynos and Qualcomm based devices at the same time, with the same model name but different device identifiers. Please make sure you downloaded Exynos based firmware for processing it with this module.
+Please be aware that Samsung releases Exynos and Qualcomm based devices at the same time, with the same model name but different device identifiers. Please make sure you downloaded Exynos based firmware for processing it with this module.
 
 ## How to validate if a modem.bin is a Non-Exynos one
 
